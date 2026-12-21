@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Počítání s kuličkami – podpora / Support</title>
+<style>
+  :root { color-scheme: light dark; --accent: #2E73E6; --muted: #6b6b70; --line: #e3e3e8; }
+  @media (prefers-color-scheme: dark) { :root { --muted: #a0a0a8; --line: #333338; } }
+  body { font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+         max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+  header { display: flex; gap: 18px; align-items: center; }
+  header img { width: 88px; height: 88px; border-radius: 20px; }
+  header h1 { margin: 0; font-size: 32px; }
+  header p { margin: 4px 0 0; color: var(--muted); }
+  nav { margin: 20px 0 8px; display: flex; gap: 8px; flex-wrap: wrap; }
+  nav a { padding: 6px 14px; border: 1px solid var(--line); border-radius: 999px;
+          text-decoration: none; color: inherit; font-size: 15px; }
+  nav a:hover { border-color: var(--accent); color: var(--accent); }
+  section { border-top: 1px solid var(--line); margin-top: 32px; padding-top: 8px; }
+  h2 { font-size: 24px; margin: 20px 0 8px; }
+  h3 { font-size: 18px; margin: 20px 0 4px; }
+  .summary { border-left: 4px solid var(--accent); padding: 4px 0 4px 14px; font-weight: 600; }
+  .date { color: var(--muted); font-size: 15px; }
+  li { margin: 4px 0; }
+</style>
+</head>
+<body>
+<header>
+  <img src="icon.png" alt="">
+  <div>
+    <h1>Počítání s kuličkami</h1>
+    <p>Kalkulačka, cvičení a počítadlo pro malé děti · iPhone a iPad</p>
+  </div>
+</header>
+<nav><a href="#cs">Čeština</a><a href="#en">English</a><a href="privacy.html">Soukromí · Privacy</a></nav>
+
+<section id="cs" lang="cs">
+  <h2>O aplikaci</h2>
+  <p>Aplikace pro děti, které se učí počítat. Všechno, na co dítě ťukne, řekne česky nahlas –
+     čísla, znaménka i celý příklad s výsledkem („tři plus čtyři rovná se sedm“).
+     Funguje bez internetu, bez účtu, bez reklam a bez nákupů.</p>
+
+  <h2>Nápověda</h2>
+  <h3>🔢 Kalkulačka</h3>
+  <ul>
+    <li>Ťukni na čísla a znaménka, tlačítko <b>=</b> spočítá příklad a přečte celou větu.</li>
+    <li><b>C</b> všechno smaže. Nulou dělit nejde – kalkulačka to řekne.</li>
+  </ul>
+  <h3>⭐️ Cvičení</h3>
+  <ul>
+    <li>Aplikace přečte příklad (modrý reproduktor ho přečte znovu). Napiš výsledek a dej <b>OK</b>.</li>
+    <li>Za správnou odpověď je hvězdička. Nahoře se volí <b>do 10</b>, <b>do 20</b> nebo <b>násobilka</b>.</li>
+    <li>V režimu <b>🧮 Kuličky</b> se odpovídá na počítadle.</li>
+  </ul>
+  <h3>🧮 Počítadlo</h3>
+  <ul>
+    <li>Ťuknutím nebo tažením prstem se kulička posune i s kuličkami před ní. Kuličky vlevo se počítají nahlas.</li>
+    <li>Režim <b>Příklady</b> nakreslí příklad kuličkami – výsledek se nastaví na počítadle.</li>
+  </ul>
+  <h3>❓ Nápověda</h3>
+  <p>Na kartě <b>Nápověda</b> je krátký návod ke každé kartě a <b>ukázky</b>: aplikace sama předvede,
+     jak se karta ovládá – nebo celou aplikaci najednou (<b>Ukázka celé aplikace</b>). Ťuknutí ukázku zastaví.</p>
+
+  <h2>Časté otázky</h2>
+  <h3>Aplikace nemluví</h3>
+  <p>Zesilte hlasitost. Hlas mluví i při ztlumeném zvuku (přepínač ticha). Pokud zní cizím přízvukem,
+     stáhněte český hlas: <i>Nastavení → Zpřístupnění → Předčítaný obsah → Hlasy → Čeština</i>.</p>
+
+  <h2>Kontakt</h2>
+  <p>Dotazy a nápady pište na <a href="https://github.com/navidofek-cmyk/kalkulacka/issues">GitHub Issues</a> (tlačítko <b>New issue</b>).
+     Odpovídá autor aplikace Ivan Dofek.</p>
+</section>
+
+<section id="en" lang="en">
+  <h2>About</h2>
+  <p>A calculator and maths practice app for young children learning to count. Everything the child
+     taps is read aloud in Czech – digits, operations and the whole example with its result.
+     Works offline, no account, no ads, no purchases.</p>
+  <ul>
+    <li><b>Calculator</b> – big colourful buttons; = reads the whole example aloud; division by zero is explained.</li>
+    <li><b>Practice</b> – addition/subtraction up to 10 or 20, or the multiplication table; answer with keys or beads, collect stars.</li>
+    <li><b>Abacus</b> – a school abacus (5 rows of 10 beads) for counting, or examples drawn as beads.</li>
+  </ul>
+  <p>The <b>Help</b> tab has short instructions and <b>demos</b> – the app plays each tab by itself,
+     or the whole app at once (<b>Ukázka celé aplikace</b>). A tap stops the demo.</p>
+  <h2>Support</h2>
+  <p>No sound? Turn the volume up – speech plays even in silent mode. Questions and ideas:
+     <a href="https://github.com/navidofek-cmyk/kalkulacka/issues">GitHub Issues</a> (<b>New issue</b> button). The developer, Ivan Dofek, will reply.</p>
+</section>
+</body>
+</html>
